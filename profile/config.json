@@ -1,0 +1,23 @@
+{
+  "username": "ashok123dev",
+  "name": "ASHOK",
+  "role": "MERN stack developer and B.Tech ECE student",
+  "location": "India",
+  "about": [
+    ["building MERN stack projects", "now"],
+    ["posting a daily MERN content series", "now"],
+    ["built Skill Swap with the MERN stack", "2026"],
+    ["joined hackathons regularly", "2026"]
+  ],
+  "stack": ["HTML5", "CSS3", "JavaScript", "React", "Node.js", "Express", "MongoDB", "Three.js", "Git", "GitHub"],
+  "projects": [
+    {"name": "skill-swap", "description": "A platform for swapping skills.", "language": "JavaScript", "tags": ["MERN"]},
+    {"name": "ecommerce-mern-app", "description": "An e-commerce web app.", "language": "JavaScript", "tags": ["MERN"]}
+  ],
+  "links": {
+    "GitHub": "https://github.com/ashok123dev",
+    "LinkedIn": "https://linkedin.com/in/ashok-poola-244200371",
+    "Instagram": "",
+    "Email": ""
+  }
+}
